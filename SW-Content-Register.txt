@@ -1,0 +1,41 @@
+﻿NXP Software Content Register
+Name: dm-pcf85x63xx-real-time-clock-demo-app
+Version: 1.0
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
+License File: LICENSE.txt
+Description: This example demo describes how to configure PCF85263ATL, PCF85063AT and PCF85063TP boards for FRDM-MCXA153 and FRDM-MCXN947
+Release location: https://github.com/nxp-appcodehub/dm-pcf85x63xx-real-time-clock-demo-app
+
+Origin: NXP (BSD-3-Clause)
+        ARM CMSIS 6.1.0 (Apache-2.0) -https://github.com/ARM-software/CMSIS_6/releases/tag/6.1.0
+ 
+ 
+Windows Tools: RTC_GUI.msi
+Version: 1.0
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
+License File: LICENSE.txt
+Description: This GUI demonstrates how to configure and usePCF85263ATL, PCF85063AT and PCF85063TP boards features for FRDM-MCXA153 and FRDM-MCXN947
+Location: dm-pcf85063at-tp-real-time-clock-demo-app/example_GUI/host_setup/RTC_GUI.msi	
+Origin: NXP (proprietary)
+	CsvHelper 33.0.1(Apache-2.0) -https://www.nuget.org/packages/CsvHelper/33.0.1
+	ScottPlot 4.1.60 (MIT) - https://www.nuget.org/packages/ScottPlot/4.1.60
+	ScottPlot.WPF 4.1.60(MIT)-https://www.nuget.org/packages/ScottPlot.WPF/4.1.60
+	System.IO 4.3.0(MIT)- https://www.nuget.org/packages/System.IO/
+	System.IO.Ports 8.0.0(MIT)- https://www.nuget.org/packages/System.IO.Ports/8.0.0
+	System.Management 8.0.0(MIT)https://www.nuget.org/packages/System.Management/8.0.0
+
+
+Windows Tools: setup.exe
+Version: 1.0
+Outgoing License: LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
+License File: LICENSE.txt
+Description: This GUI demonstrates how to configure and usePCF85263ATL, PCF85063AT and PCF85063TP boards features for FRDM-MCXA153 and FRDM-MCXN947
+Location: dm-pcf85063at-tp-real-time-clock-demo-app/example_GUI/host_setup/setup.exe
+Origin: NXP (proprietary)
+        CsvHelper 33.0.1(Apache-2.0) -https://www.nuget.org/packages/CsvHelper/33.0.1
+        ScottPlot 4.1.60 (MIT) - https://www.nuget.org/packages/ScottPlot/4.1.60
+        ScottPlot.WPF 4.1.60(MIT)-https://www.nuget.org/packages/ScottPlot.WPF/4.1.60
+        System.IO 4.3.0(MIT)- https://www.nuget.org/packages/System.IO/
+        System.IO.Ports 8.0.0(MIT)- https://www.nuget.org/packages/System.IO.Ports/8.0.0
+        System.Management 8.0.0(MIT)https://www.nuget.org/packages/System.Management/8.0.0
+		
